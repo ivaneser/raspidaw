@@ -1,5 +1,5 @@
 China D Gong 72 v3 - a session for the Yamaha SEQTRAK
-from the Midi Router video, https://github.com/ivaneser/raspidaw
+from the video "MIDI DAW for Raspberry Pi", https://github.com/ivaneser/raspidaw
 
 WHAT IS INSIDE
   China D Gong 72 v3.Y3P   the project: patterns, scenes and the presets of tracks 1-10

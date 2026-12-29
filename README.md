@@ -1,7 +1,7 @@
 # MIDI DAW for Raspberry Pi (raspidaw)
 
 A music studio on a Raspberry Pi: connect synthesizers over USB and record clips, songs and scenes from a web page.
-Everything works by hand, and an AI can control all of it too, over MCP. In the video the program is called Midi Router.
+Everything works by hand, and an AI can control all of it too, over MCP.
 
 **[Watch the demo video](https://github.com/ivaneser/raspidaw/releases/download/demo-video/raspidaw-demo-1080p.mp4)** (12:58, 60 MB)
 
