@@ -1,0 +1,6796 @@
+{
+  "version": 1,
+  "savedAt": "2026-12-28T20:28:37.445Z",
+  "tempo": 72,
+  "recordMode": "none",
+  "slotsPerTrack": 6,
+  "loopLenBeats": 32,
+  "masterLoopBars": null,
+  "globalCycleLocked": false,
+  "scale": {
+    "root": 0,
+    "id": null
+  },
+  "midiClockEnabled": true,
+  "metronome": {
+    "enabled": false,
+    "note": 57,
+    "accentNote": 60,
+    "beatsPerMeasure": 4
+  },
+  "scenes": [
+    {
+      "clips": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "elements": 0
+    },
+    {
+      "clips": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "elements": 0
+    },
+    {
+      "clips": [
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        2
+      ],
+      "elements": 0
+    },
+    {
+      "clips": [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        2,
+        2,
+        0,
+        2,
+        3
+      ],
+      "elements": 0
+    },
+    {
+      "clips": [
+        1,
+        1,
+        0,
+        1,
+        -1,
+        0,
+        3,
+        3,
+        1,
+        3,
+        4
+      ],
+      "elements": 0
+    },
+    {
+      "clips": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        4,
+        4,
+        2,
+        4,
+        0
+      ],
+      "elements": 0
+    },
+    {
+      "clips": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        2,
+        5,
+        4,
+        3,
+        5,
+        2
+      ],
+      "elements": 0
+    },
+    {
+      "clips": [
+        -1,
+        3,
+        -1,
+        3,
+        2,
+        -1,
+        0,
+        5,
+        4,
+        0,
+        1
+      ],
+      "elements": 0
+    },
+    {
+      "clips": [
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        1,
+        2,
+        5,
+        1,
+        0
+      ],
+      "elements": 0
+    },
+    {
+      "clips": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        2,
+        3,
+        3,
+        2,
+        4
+      ],
+      "elements": 0
+    },
+    {
+      "clips": [
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        3,
+        4,
+        4,
+        3,
+        1
+      ],
+      "elements": 0
+    },
+    {
+      "clips": [
+        -1,
+        5,
+        -1,
+        5,
+        3,
+        -1,
+        4,
+        5,
+        5,
+        4,
+        1
+      ],
+      "elements": 0
+    },
+    {
+      "clips": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        5,
+        -1,
+        -1,
+        5,
+        0
+      ],
+      "elements": 0
+    },
+    {
+      "clips": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        5,
+        0,
+        3,
+        0,
+        4,
+        3
+      ],
+      "elements": 0
+    },
+    {
+      "clips": [
+        5,
+        5,
+        2,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "elements": 0
+    },
+    {
+      "clips": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        1
+      ],
+      "elements": 0
+    }
+  ],
+  "tracks": [
+    {
+      "channel": 1,
+      "channelAssigned": true,
+      "armed": false,
+      "muted": false,
+      "soloed": false,
+      "clips": [
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 116,
+              "start": 0,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 110,
+              "start": 4.01,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 114,
+              "start": 8.03,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 108,
+              "start": 11.99,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 116,
+              "start": 16,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 110,
+              "start": 19.99,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 114,
+              "start": 24.01,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 108,
+              "start": 28.01,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 100,
+              "start": 31.01,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 118,
+              "start": 0.03,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 96,
+              "start": 3.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 112,
+              "start": 3.99,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 96,
+              "start": 6.99,
+              "dur": 0.25
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 116,
+              "start": 8.01,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 112,
+              "start": 12.01,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 116,
+              "start": 15.98,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 98,
+              "start": 19.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 112,
+              "start": 20,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 96,
+              "start": 23.02,
+              "dur": 0.25
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 114,
+              "start": 23.98,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 112,
+              "start": 27.99,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 98,
+              "start": 30.97,
+              "dur": 0.25
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 116,
+              "start": 0,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 110,
+              "start": 3.99,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 100,
+              "start": 5.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 104,
+              "start": 6.48,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 116,
+              "start": 8.02,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 110,
+              "start": 12.01,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 96,
+              "start": 13.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 100,
+              "start": 15,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 116,
+              "start": 15.98,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 110,
+              "start": 20.03,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 100,
+              "start": 22.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 104,
+              "start": 22.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 116,
+              "start": 23.98,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 110,
+              "start": 28.03,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 98,
+              "start": 29.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 102,
+              "start": 30.97,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 120,
+              "start": 0,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 96,
+              "start": 2.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 114,
+              "start": 4.02,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 98,
+              "start": 6.98,
+              "dur": 0.25
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 102,
+              "start": 7.47,
+              "dur": 0.25
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 122,
+              "start": 8,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 100,
+              "start": 9.97,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 104,
+              "start": 11.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 118,
+              "start": 12,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 104,
+              "start": 14.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 110,
+              "start": 15.03,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 120,
+              "start": 15.98,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 98,
+              "start": 19.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 116,
+              "start": 20,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 100,
+              "start": 23.03,
+              "dur": 0.25
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 104,
+              "start": 23.48,
+              "dur": 0.25
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 122,
+              "start": 24,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 104,
+              "start": 26.03,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 108,
+              "start": 26.97,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 118,
+              "start": 27.99,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 108,
+              "start": 29.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 112,
+              "start": 30.99,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 116,
+              "start": 0.03,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 112,
+              "start": 3.98,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 114,
+              "start": 8.02,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 110,
+              "start": 11.99,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 116,
+              "start": 16.02,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 112,
+              "start": 19.98,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 114,
+              "start": 23.98,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 110,
+              "start": 28.03,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 90,
+              "start": 31.47,
+              "dur": 0.25
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 124,
+              "start": 0.01,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 100,
+              "start": 1.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 120,
+              "start": 4.01,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 104,
+              "start": 5.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 108,
+              "start": 6.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 112,
+              "start": 7.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 116,
+              "start": 7.52,
+              "dur": 0.25
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 124,
+              "start": 7.98,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 104,
+              "start": 10.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 120,
+              "start": 11.98,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 104,
+              "start": 14.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 110,
+              "start": 15.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 124,
+              "start": 16.02,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 104,
+              "start": 18,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 108,
+              "start": 19,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 122,
+              "start": 19.98,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 106,
+              "start": 22.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 112,
+              "start": 23.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 116,
+              "start": 23.52,
+              "dur": 0.25
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 124,
+              "start": 24.03,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 108,
+              "start": 26.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 112,
+              "start": 26.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 122,
+              "start": 28,
+              "dur": 1
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 112,
+              "start": 29.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 1,
+              "note": 60,
+              "velocity": 118,
+              "start": 30.99,
+              "dur": 0.5
+            }
+          ]
+        }
+      ],
+      "onDevice": [
+        3326581876,
+        2383296600,
+        879591550,
+        2542171238,
+        2562665918,
+        2501158350
+      ],
+      "onDeviceName": "SEQTRAK"
+    },
+    {
+      "channel": 2,
+      "channelAssigned": true,
+      "armed": false,
+      "muted": false,
+      "soloed": false,
+      "clips": [
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 88,
+              "start": 2.52,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 84,
+              "start": 6.51,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 10.48,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 82,
+              "start": 14.5,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 18.5,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 84,
+              "start": 22.52,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 26.52,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 82,
+              "start": 30.49,
+              "dur": 1
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 90,
+              "start": 2.48,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 84,
+              "start": 4.48,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 6.5,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 88,
+              "start": 10.49,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 84,
+              "start": 12.47,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 14.52,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 88,
+              "start": 18.51,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 84,
+              "start": 20.49,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 22.47,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 88,
+              "start": 26.49,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 84,
+              "start": 28.51,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 30.47,
+              "dur": 1
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 2.48,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 88,
+              "start": 6.47,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 84,
+              "start": 10.47,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 14.51,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 84,
+              "start": 18.51,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 88,
+              "start": 22.51,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 84,
+              "start": 26.49,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 30.49,
+              "dur": 1
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 90,
+              "start": 2.47,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 6.52,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 88,
+              "start": 10.5,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 84,
+              "start": 12.48,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 88,
+              "start": 14.48,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 90,
+              "start": 18.49,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 22.49,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 88,
+              "start": 26.51,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 84,
+              "start": 28.47,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 88,
+              "start": 30.52,
+              "dur": 1
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 88,
+              "start": 2.48,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 84,
+              "start": 6.48,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 10.51,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 84,
+              "start": 14.48,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 18.53,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 84,
+              "start": 22.51,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 26.51,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 84,
+              "start": 30.5,
+              "dur": 1
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 94,
+              "start": 2.52,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 88,
+              "start": 4.52,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 92,
+              "start": 6.5,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 90,
+              "start": 10.48,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 86,
+              "start": 12.51,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 90,
+              "start": 14.53,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 92,
+              "start": 18.49,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 88,
+              "start": 20.51,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 92,
+              "start": 22.48,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 90,
+              "start": 26.52,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 88,
+              "start": 28,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 92,
+              "start": 29,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 90,
+              "start": 30.01,
+              "dur": 1
+            },
+            {
+              "channel": 2,
+              "note": 60,
+              "velocity": 94,
+              "start": 31,
+              "dur": 1
+            }
+          ]
+        }
+      ],
+      "onDevice": [
+        3861588010,
+        954001586,
+        338829476,
+        2746705288,
+        3182721834,
+        1453615102
+      ],
+      "onDeviceName": "SEQTRAK"
+    },
+    {
+      "channel": 3,
+      "channelAssigned": true,
+      "armed": false,
+      "muted": false,
+      "soloed": false,
+      "clips": [
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 92,
+              "start": 4.01,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 90,
+              "start": 12.01,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 92,
+              "start": 19.99,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 90,
+              "start": 28.02,
+              "dur": 1
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 98,
+              "start": 3.98,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 94,
+              "start": 12.02,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 96,
+              "start": 20,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 94,
+              "start": 27.98,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 88,
+              "start": 30.99,
+              "dur": 0.25
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 96,
+              "start": 4,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 92,
+              "start": 11.98,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 88,
+              "start": 14.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 92,
+              "start": 15.03,
+              "dur": 0.5
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 94,
+              "start": 20.01,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 92,
+              "start": 28,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 90,
+              "start": 30.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 94,
+              "start": 31,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 100,
+              "start": 4.02,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 90,
+              "start": 10.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 94,
+              "start": 11,
+              "dur": 0.5
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 98,
+              "start": 12.02,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 98,
+              "start": 20.01,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 92,
+              "start": 25.97,
+              "dur": 0.5
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 96,
+              "start": 26.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 100,
+              "start": 27.99,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 96,
+              "start": 30.99,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 96,
+              "start": 4.01,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 94,
+              "start": 12,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 96,
+              "start": 20.01,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 94,
+              "start": 28.01,
+              "dur": 1
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 104,
+              "start": 4.03,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 100,
+              "start": 12,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 96,
+              "start": 13.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 100,
+              "start": 15.03,
+              "dur": 0.5
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 102,
+              "start": 19.99,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 100,
+              "start": 28.02,
+              "dur": 1
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 98,
+              "start": 29.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 3,
+              "note": 60,
+              "velocity": 102,
+              "start": 30.99,
+              "dur": 0.5
+            }
+          ]
+        }
+      ],
+      "onDevice": [
+        2137752922,
+        3358212842,
+        3837526014,
+        2202462202,
+        3226473602,
+        797834370
+      ],
+      "onDeviceName": "SEQTRAK"
+    },
+    {
+      "channel": 4,
+      "channelAssigned": true,
+      "armed": false,
+      "muted": false,
+      "soloed": false,
+      "clips": [
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 0.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 0.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 1.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 1.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 2,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 2.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 3.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 3.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 8.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 8.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 9,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 9.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 9.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 10.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 11,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 11.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 16.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 16.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 16.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 17.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 17.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 18.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 19,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 19.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 24.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 24.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 25.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 25.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 26.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 26.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 26.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 27.52,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 0,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 0.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 1.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 1.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 2.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 2.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 3,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 3.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 8.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 8.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 9,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 9.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 10.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 10.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 11.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 11.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 15.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 16.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 17.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 17.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 18,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 18.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 18.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 19.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 24.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 24.48,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 25,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 25.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 26.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 26.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 27.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 27.49,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 0.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 0.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 1.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 1.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 1.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 2.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 3.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 3.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 7.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 8.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 9.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 9.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 9.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 10.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 10.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 11.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 15.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 16.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 16.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 17.48,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 17.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 18.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 19,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 19.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 23.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 24.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 25,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 25.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 26,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 26.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 62,
+              "start": 27.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 58,
+              "start": 27.48,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 0.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 0.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 1,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 1.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 70,
+              "start": 2.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 2.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 3.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 3.48,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 7.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 8.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 9.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 9.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 70,
+              "start": 10,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 10.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 11.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 11.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 16.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 16.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 17.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 17.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 70,
+              "start": 18.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 18.48,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 19.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 19.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 24.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 24.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 25.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 25.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 70,
+              "start": 26.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 26.48,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 27.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 27.5,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 0,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 0.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 1.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 1.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 2.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 2.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 3,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 3.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 7.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 8.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 9.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 9.48,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 10,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 10.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 10.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 11.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 16.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 16.48,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 17.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 17.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 18,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 18.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 18.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 19.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 24.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 24.48,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 64,
+              "start": 25.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 25.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 26.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 26.48,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 66,
+              "start": 27,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 60,
+              "start": 27.48,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 74,
+              "start": 0,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 0.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 72,
+              "start": 1.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 1.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 76,
+              "start": 2.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 2.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 72,
+              "start": 3.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 3.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 74,
+              "start": 8.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 8.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 72,
+              "start": 9.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 9.52,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 76,
+              "start": 10,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 10.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 72,
+              "start": 11.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 11.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 74,
+              "start": 16,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 16.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 72,
+              "start": 17.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 17.48,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 76,
+              "start": 17.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 18.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 72,
+              "start": 19.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 19.49,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 74,
+              "start": 24.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 24.51,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 72,
+              "start": 24.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 25.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 76,
+              "start": 26.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 26.5,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 72,
+              "start": 27,
+              "dur": 0.5
+            },
+            {
+              "channel": 4,
+              "note": 60,
+              "velocity": 68,
+              "start": 27.5,
+              "dur": 0.5
+            }
+          ]
+        }
+      ],
+      "onDevice": [
+        3627460222,
+        1972937222,
+        1680438664,
+        3284184334,
+        3379724890,
+        77988554
+      ],
+      "onDeviceName": "SEQTRAK"
+    },
+    {
+      "channel": 5,
+      "channelAssigned": true,
+      "armed": false,
+      "muted": false,
+      "soloed": false,
+      "clips": [
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 5,
+              "note": 60,
+              "velocity": 70,
+              "start": 0,
+              "dur": 2.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 5,
+              "note": 60,
+              "velocity": 84,
+              "start": 0,
+              "dur": 3.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 5,
+              "note": 60,
+              "velocity": 72,
+              "start": 0,
+              "dur": 2.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 5,
+              "note": 60,
+              "velocity": 88,
+              "start": 0,
+              "dur": 5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 5,
+              "note": 60,
+              "velocity": 74,
+              "start": 0,
+              "dur": 2.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 5,
+              "note": 60,
+              "velocity": 96,
+              "start": 0,
+              "dur": 6
+            }
+          ]
+        }
+      ],
+      "onDevice": [
+        2312948500,
+        2312962954,
+        2312950422,
+        2312968298,
+        2312952344,
+        2312976986
+      ],
+      "onDeviceName": "SEQTRAK"
+    },
+    {
+      "channel": 6,
+      "channelAssigned": true,
+      "armed": false,
+      "muted": false,
+      "soloed": false,
+      "clips": [
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 6,
+              "note": 62,
+              "velocity": 64,
+              "start": 0,
+              "dur": 14
+            },
+            {
+              "channel": 6,
+              "note": 62,
+              "velocity": 62,
+              "start": 16,
+              "dur": 14
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 6,
+              "note": 66,
+              "velocity": 72,
+              "start": 0,
+              "dur": 7
+            },
+            {
+              "channel": 6,
+              "note": 64,
+              "velocity": 68,
+              "start": 8,
+              "dur": 7
+            },
+            {
+              "channel": 6,
+              "note": 62,
+              "velocity": 66,
+              "start": 16,
+              "dur": 7
+            },
+            {
+              "channel": 6,
+              "note": 64,
+              "velocity": 68,
+              "start": 24,
+              "dur": 7
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 6,
+              "note": 57,
+              "velocity": 66,
+              "start": 0,
+              "dur": 14
+            },
+            {
+              "channel": 6,
+              "note": 57,
+              "velocity": 64,
+              "start": 16,
+              "dur": 14
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 6,
+              "note": 69,
+              "velocity": 76,
+              "start": 0,
+              "dur": 7
+            },
+            {
+              "channel": 6,
+              "note": 66,
+              "velocity": 72,
+              "start": 8,
+              "dur": 7
+            },
+            {
+              "channel": 6,
+              "note": 62,
+              "velocity": 70,
+              "start": 16,
+              "dur": 7
+            },
+            {
+              "channel": 6,
+              "note": 66,
+              "velocity": 72,
+              "start": 24,
+              "dur": 7
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 6,
+              "note": 62,
+              "velocity": 68,
+              "start": 0,
+              "dur": 14
+            },
+            {
+              "channel": 6,
+              "note": 62,
+              "velocity": 66,
+              "start": 16,
+              "dur": 14
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 6,
+              "note": 74,
+              "velocity": 96,
+              "start": 0,
+              "dur": 7
+            },
+            {
+              "channel": 6,
+              "note": 81,
+              "velocity": 92,
+              "start": 8,
+              "dur": 7
+            },
+            {
+              "channel": 6,
+              "note": 78,
+              "velocity": 94,
+              "start": 16,
+              "dur": 7
+            },
+            {
+              "channel": 6,
+              "note": 74,
+              "velocity": 96,
+              "start": 24,
+              "dur": 7
+            }
+          ]
+        }
+      ],
+      "onDevice": [
+        657742908,
+        788293434,
+        295586972,
+        3348131193,
+        3334020796,
+        116159767
+      ],
+      "onDeviceName": "SEQTRAK"
+    },
+    {
+      "channel": 7,
+      "channelAssigned": true,
+      "armed": false,
+      "muted": false,
+      "soloed": false,
+      "clips": [
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 84,
+              "start": 0,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 82,
+              "start": 1.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 84,
+              "start": 2,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 82,
+              "start": 3.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 84,
+              "start": 4,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 82,
+              "start": 5,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 84,
+              "start": 6.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 82,
+              "start": 6.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 84,
+              "start": 7.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 82,
+              "start": 9.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 84,
+              "start": 9.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 82,
+              "start": 10.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 84,
+              "start": 12,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 82,
+              "start": 13.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 84,
+              "start": 13.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 82,
+              "start": 15.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 81,
+              "start": 16.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 79,
+              "start": 17,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 81,
+              "start": 17.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 79,
+              "start": 18.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 81,
+              "start": 19.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 79,
+              "start": 21.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 81,
+              "start": 22,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 79,
+              "start": 23.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 81,
+              "start": 24,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 79,
+              "start": 24.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 81,
+              "start": 26,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 79,
+              "start": 26.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 81,
+              "start": 28,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 79,
+              "start": 28.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 81,
+              "start": 29.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 79,
+              "start": 31.01,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 84,
+              "start": 0,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 82,
+              "start": 1,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 84,
+              "start": 1.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 82,
+              "start": 3.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 84,
+              "start": 4,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 82,
+              "start": 5,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 84,
+              "start": 6,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 57,
+              "velocity": 82,
+              "start": 7.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 84,
+              "start": 8.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 82,
+              "start": 8.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 84,
+              "start": 10.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 82,
+              "start": 11.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 84,
+              "start": 12.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 82,
+              "start": 12.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 84,
+              "start": 13.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 57,
+              "velocity": 82,
+              "start": 15,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 81,
+              "start": 15.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 79,
+              "start": 17.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 81,
+              "start": 18,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 79,
+              "start": 19,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 81,
+              "start": 20.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 79,
+              "start": 21.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 81,
+              "start": 21.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 57,
+              "velocity": 79,
+              "start": 23.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 81,
+              "start": 23.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 79,
+              "start": 24.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 81,
+              "start": 25.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 79,
+              "start": 27.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 81,
+              "start": 28,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 79,
+              "start": 29.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 81,
+              "start": 30.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 57,
+              "velocity": 79,
+              "start": 31.01,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 84,
+              "start": 0,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 82,
+              "start": 1,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 84,
+              "start": 1.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 82,
+              "start": 3.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 84,
+              "start": 4.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 82,
+              "start": 5.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 84,
+              "start": 6.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 82,
+              "start": 7.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 84,
+              "start": 7.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 82,
+              "start": 8.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 84,
+              "start": 10.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 82,
+              "start": 10.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 83,
+              "velocity": 84,
+              "start": 11.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 82,
+              "start": 12.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 84,
+              "start": 14.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 82,
+              "start": 15.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 81,
+              "start": 15.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 79,
+              "start": 17,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 81,
+              "start": 18.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 79,
+              "start": 18.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 81,
+              "start": 19.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 79,
+              "start": 20.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 81,
+              "start": 22,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 79,
+              "start": 23.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 81,
+              "start": 24,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 79,
+              "start": 24.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 81,
+              "start": 26,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 79,
+              "start": 27.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 83,
+              "velocity": 81,
+              "start": 28.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 79,
+              "start": 29,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 81,
+              "start": 29.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 79,
+              "start": 30.99,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 84,
+              "start": 0,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 82,
+              "start": 1.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 84,
+              "start": 1.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 82,
+              "start": 2.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 84,
+              "start": 3.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 83,
+              "velocity": 82,
+              "start": 4.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 84,
+              "start": 6,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 82,
+              "start": 7.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 84,
+              "start": 8,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 82,
+              "start": 9.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 84,
+              "start": 10,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 83,
+              "velocity": 82,
+              "start": 11.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 84,
+              "start": 12.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 82,
+              "start": 13.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 84,
+              "start": 14,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 82,
+              "start": 15,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 81,
+              "start": 15.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 79,
+              "start": 17.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 81,
+              "start": 18,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 79,
+              "start": 19.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 81,
+              "start": 19.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 83,
+              "velocity": 79,
+              "start": 21.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 81,
+              "start": 22.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 79,
+              "start": 22.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 81,
+              "start": 24.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 79,
+              "start": 24.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 81,
+              "start": 25.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 83,
+              "velocity": 79,
+              "start": 26.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 81,
+              "start": 28,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 79,
+              "start": 29.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 81,
+              "start": 30,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 79,
+              "start": 31.02,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 84,
+              "start": 0,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 82,
+              "start": 0.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 84,
+              "start": 1.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 82,
+              "start": 3.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 84,
+              "start": 4,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 82,
+              "start": 5.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 84,
+              "start": 6,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 82,
+              "start": 6.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 84,
+              "start": 7.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 82,
+              "start": 8.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 84,
+              "start": 9.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 82,
+              "start": 11,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 57,
+              "velocity": 84,
+              "start": 11.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 82,
+              "start": 13,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 84,
+              "start": 14.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 82,
+              "start": 15,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 81,
+              "start": 16.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 79,
+              "start": 17.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 81,
+              "start": 18.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 79,
+              "start": 19.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 81,
+              "start": 19.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 79,
+              "start": 21,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 81,
+              "start": 22.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 79,
+              "start": 23,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 81,
+              "start": 23.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 79,
+              "start": 24.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 81,
+              "start": 26.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 79,
+              "start": 26.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 57,
+              "velocity": 81,
+              "start": 28,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 62,
+              "velocity": 79,
+              "start": 28.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 66,
+              "velocity": 81,
+              "start": 29.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 79,
+              "start": 31.01,
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 88,
+              "start": 0,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 86,
+              "start": 1.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 88,
+              "start": 2.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 83,
+              "velocity": 86,
+              "start": 3.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 88,
+              "start": 3.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 86,
+              "start": 4.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 88,
+              "start": 6,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 86,
+              "start": 6.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 88,
+              "start": 8.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 83,
+              "velocity": 86,
+              "start": 8.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 86,
+              "velocity": 88,
+              "start": 10.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 83,
+              "velocity": 86,
+              "start": 11.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 88,
+              "start": 12,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 86,
+              "start": 13.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 88,
+              "start": 14,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 86,
+              "start": 14.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 85,
+              "start": 16.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 83,
+              "start": 16.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 85,
+              "start": 18.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 83,
+              "velocity": 83,
+              "start": 19,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 85,
+              "start": 19.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 83,
+              "start": 21.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 85,
+              "start": 21.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 83,
+              "start": 23.01,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 85,
+              "start": 24.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 83,
+              "velocity": 83,
+              "start": 24.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 86,
+              "velocity": 85,
+              "start": 25.98,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 83,
+              "velocity": 83,
+              "start": 26.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 81,
+              "velocity": 85,
+              "start": 28,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 78,
+              "velocity": 83,
+              "start": 29.02,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 74,
+              "velocity": 85,
+              "start": 29.99,
+              "dur": 0.5
+            },
+            {
+              "channel": 7,
+              "note": 69,
+              "velocity": 83,
+              "start": 31.01,
+              "dur": 0.5
+            }
+          ]
+        }
+      ],
+      "onDevice": [
+        1879981728,
+        3554618722,
+        3309510230,
+        2561595038,
+        2793882888,
+        3954824196
+      ],
+      "onDeviceName": "SEQTRAK"
+    },
+    {
+      "channel": 8,
+      "channelAssigned": true,
+      "armed": false,
+      "muted": false,
+      "soloed": false,
+      "clips": [
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 8,
+              "note": 69,
+              "velocity": 78,
+              "start": 0,
+              "dur": 3.5
+            },
+            {
+              "channel": 8,
+              "note": 74,
+              "velocity": 84,
+              "start": 4.5,
+              "dur": 4.5
+            },
+            {
+              "channel": 8,
+              "note": 71,
+              "velocity": 74,
+              "start": 11,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 69,
+              "velocity": 72,
+              "start": 16,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 74,
+              "velocity": 86,
+              "start": 20,
+              "dur": 5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 8,
+              "note": 78,
+              "velocity": 88,
+              "start": 0,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 74,
+              "velocity": 80,
+              "start": 4,
+              "dur": 2.5
+            },
+            {
+              "channel": 8,
+              "note": 71,
+              "velocity": 78,
+              "start": 7,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 69,
+              "velocity": 76,
+              "start": 11,
+              "dur": 4
+            },
+            {
+              "channel": 8,
+              "note": 71,
+              "velocity": 78,
+              "start": 16,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 74,
+              "velocity": 82,
+              "start": 20,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 78,
+              "velocity": 90,
+              "start": 24,
+              "dur": 5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 8,
+              "note": 66,
+              "velocity": 76,
+              "start": 0,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 69,
+              "velocity": 80,
+              "start": 4,
+              "dur": 4
+            },
+            {
+              "channel": 8,
+              "note": 74,
+              "velocity": 90,
+              "start": 9,
+              "dur": 6
+            },
+            {
+              "channel": 8,
+              "note": 69,
+              "velocity": 78,
+              "start": 17,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 66,
+              "velocity": 74,
+              "start": 21,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 62,
+              "velocity": 72,
+              "start": 25,
+              "dur": 6
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 8,
+              "note": 81,
+              "velocity": 96,
+              "start": 0,
+              "dur": 3.5
+            },
+            {
+              "channel": 8,
+              "note": 78,
+              "velocity": 88,
+              "start": 4.5,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 74,
+              "velocity": 86,
+              "start": 8.5,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 71,
+              "velocity": 80,
+              "start": 12,
+              "dur": 3.5
+            },
+            {
+              "channel": 8,
+              "note": 74,
+              "velocity": 84,
+              "start": 17,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 78,
+              "velocity": 88,
+              "start": 21,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 81,
+              "velocity": 98,
+              "start": 25,
+              "dur": 6
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 8,
+              "note": 69,
+              "velocity": 82,
+              "start": 0,
+              "dur": 4.5
+            },
+            {
+              "channel": 8,
+              "note": 71,
+              "velocity": 76,
+              "start": 5,
+              "dur": 2
+            },
+            {
+              "channel": 8,
+              "note": 74,
+              "velocity": 92,
+              "start": 7.5,
+              "dur": 7.5
+            },
+            {
+              "channel": 8,
+              "note": 71,
+              "velocity": 78,
+              "start": 17,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 69,
+              "velocity": 76,
+              "start": 21,
+              "dur": 4
+            },
+            {
+              "channel": 8,
+              "note": 74,
+              "velocity": 88,
+              "start": 26,
+              "dur": 5
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 8,
+              "note": 83,
+              "velocity": 104,
+              "start": 0,
+              "dur": 3.5
+            },
+            {
+              "channel": 8,
+              "note": 81,
+              "velocity": 96,
+              "start": 4.5,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 78,
+              "velocity": 94,
+              "start": 8.5,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 74,
+              "velocity": 88,
+              "start": 12,
+              "dur": 3.5
+            },
+            {
+              "channel": 8,
+              "note": 78,
+              "velocity": 92,
+              "start": 17,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 81,
+              "velocity": 96,
+              "start": 21,
+              "dur": 3
+            },
+            {
+              "channel": 8,
+              "note": 83,
+              "velocity": 106,
+              "start": 25,
+              "dur": 6
+            }
+          ]
+        }
+      ],
+      "onDevice": [
+        764602868,
+        569566674,
+        879339486,
+        3103449232,
+        2625948434,
+        3942154837
+      ],
+      "onDeviceName": "SEQTRAK"
+    },
+    {
+      "channel": 9,
+      "channelAssigned": true,
+      "armed": false,
+      "muted": false,
+      "soloed": false,
+      "clips": [
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 9,
+              "note": 74,
+              "velocity": 84,
+              "start": 1.5,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 69,
+              "velocity": 80,
+              "start": 5.5,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 74,
+              "velocity": 82,
+              "start": 9.5,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 69,
+              "velocity": 78,
+              "start": 13.51,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 74,
+              "velocity": 82,
+              "start": 17.5,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 69,
+              "velocity": 78,
+              "start": 21.5,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 74,
+              "velocity": 80,
+              "start": 25.52,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 69,
+              "velocity": 76,
+              "start": 29.49,
+              "dur": 0.4
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 9,
+              "note": 66,
+              "velocity": 86,
+              "start": 1.51,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 69,
+              "velocity": 82,
+              "start": 3.52,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 74,
+              "velocity": 88,
+              "start": 7.5,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 69,
+              "velocity": 82,
+              "start": 11.51,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 66,
+              "velocity": 80,
+              "start": 14.49,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 74,
+              "velocity": 86,
+              "start": 19.49,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 69,
+              "velocity": 82,
+              "start": 23.51,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 66,
+              "velocity": 84,
+              "start": 27.52,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 62,
+              "velocity": 80,
+              "start": 30.49,
+              "dur": 0.4
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 9,
+              "note": 69,
+              "velocity": 84,
+              "start": 2.52,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 62,
+              "velocity": 80,
+              "start": 5.49,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 69,
+              "velocity": 82,
+              "start": 10.49,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 74,
+              "velocity": 86,
+              "start": 13.49,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 69,
+              "velocity": 84,
+              "start": 18.49,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 62,
+              "velocity": 80,
+              "start": 21.52,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 69,
+              "velocity": 82,
+              "start": 26.51,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 74,
+              "velocity": 86,
+              "start": 29.49,
+              "dur": 0.4
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 9,
+              "note": 74,
+              "velocity": 88,
+              "start": 1.51,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 78,
+              "velocity": 84,
+              "start": 3.51,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 81,
+              "velocity": 90,
+              "start": 5.48,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 78,
+              "velocity": 86,
+              "start": 9.48,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 74,
+              "velocity": 88,
+              "start": 13.5,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 78,
+              "velocity": 86,
+              "start": 17.49,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 81,
+              "velocity": 90,
+              "start": 19.49,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 78,
+              "velocity": 88,
+              "start": 23.51,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 74,
+              "velocity": 86,
+              "start": 27.49,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 81,
+              "velocity": 92,
+              "start": 30.5,
+              "dur": 0.4
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 9,
+              "note": 66,
+              "velocity": 84,
+              "start": 1.51,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 69,
+              "velocity": 80,
+              "start": 4.51,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 62,
+              "velocity": 86,
+              "start": 6.5,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 66,
+              "velocity": 82,
+              "start": 10.51,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 69,
+              "velocity": 84,
+              "start": 13.51,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 66,
+              "velocity": 82,
+              "start": 17.51,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 69,
+              "velocity": 80,
+              "start": 21.49,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 62,
+              "velocity": 84,
+              "start": 24.48,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 66,
+              "velocity": 82,
+              "start": 27.48,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 69,
+              "velocity": 84,
+              "start": 30.51,
+              "dur": 0.4
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 9,
+              "note": 74,
+              "velocity": 96,
+              "start": 0.99,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 78,
+              "velocity": 92,
+              "start": 2.51,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 81,
+              "velocity": 96,
+              "start": 4,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 83,
+              "velocity": 94,
+              "start": 5.49,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 81,
+              "velocity": 92,
+              "start": 8.5,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 78,
+              "velocity": 90,
+              "start": 10.02,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 74,
+              "velocity": 94,
+              "start": 12.52,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 78,
+              "velocity": 92,
+              "start": 15.98,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 81,
+              "velocity": 94,
+              "start": 17.49,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 83,
+              "velocity": 96,
+              "start": 19.01,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 81,
+              "velocity": 92,
+              "start": 21.51,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 78,
+              "velocity": 90,
+              "start": 23.02,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 74,
+              "velocity": 94,
+              "start": 25.5,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 81,
+              "velocity": 96,
+              "start": 28,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 83,
+              "velocity": 94,
+              "start": 29.02,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 86,
+              "velocity": 98,
+              "start": 30.01,
+              "dur": 0.4
+            },
+            {
+              "channel": 9,
+              "note": 83,
+              "velocity": 96,
+              "start": 31.01,
+              "dur": 0.4
+            }
+          ]
+        }
+      ],
+      "onDevice": [
+        2740333200,
+        4015728309,
+        3651607664,
+        1447636267,
+        4081717644,
+        1244867799
+      ],
+      "onDeviceName": "SEQTRAK"
+    },
+    {
+      "channel": 10,
+      "channelAssigned": true,
+      "armed": false,
+      "muted": false,
+      "soloed": false,
+      "clips": [
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 10,
+              "note": 74,
+              "velocity": 80,
+              "start": 0,
+              "dur": 7
+            },
+            {
+              "channel": 10,
+              "note": 69,
+              "velocity": 74,
+              "start": 8,
+              "dur": 7
+            },
+            {
+              "channel": 10,
+              "note": 74,
+              "velocity": 78,
+              "start": 16,
+              "dur": 7
+            },
+            {
+              "channel": 10,
+              "note": 69,
+              "velocity": 72,
+              "start": 24,
+              "dur": 7
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 10,
+              "note": 81,
+              "velocity": 78,
+              "start": 0,
+              "dur": 7
+            },
+            {
+              "channel": 10,
+              "note": 74,
+              "velocity": 72,
+              "start": 8,
+              "dur": 7
+            },
+            {
+              "channel": 10,
+              "note": 81,
+              "velocity": 76,
+              "start": 16,
+              "dur": 7
+            },
+            {
+              "channel": 10,
+              "note": 74,
+              "velocity": 70,
+              "start": 24,
+              "dur": 7
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 10,
+              "note": 69,
+              "velocity": 80,
+              "start": 0,
+              "dur": 7
+            },
+            {
+              "channel": 10,
+              "note": 74,
+              "velocity": 74,
+              "start": 8,
+              "dur": 7
+            },
+            {
+              "channel": 10,
+              "note": 69,
+              "velocity": 78,
+              "start": 16,
+              "dur": 7
+            },
+            {
+              "channel": 10,
+              "note": 74,
+              "velocity": 72,
+              "start": 24,
+              "dur": 7
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 10,
+              "note": 74,
+              "velocity": 84,
+              "start": 0,
+              "dur": 7
+            },
+            {
+              "channel": 10,
+              "note": 81,
+              "velocity": 78,
+              "start": 8,
+              "dur": 7
+            },
+            {
+              "channel": 10,
+              "note": 74,
+              "velocity": 82,
+              "start": 16,
+              "dur": 7
+            },
+            {
+              "channel": 10,
+              "note": 81,
+              "velocity": 76,
+              "start": 24,
+              "dur": 7
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 10,
+              "note": 69,
+              "velocity": 76,
+              "start": 0,
+              "dur": 7
+            },
+            {
+              "channel": 10,
+              "note": 66,
+              "velocity": 72,
+              "start": 8,
+              "dur": 7
+            },
+            {
+              "channel": 10,
+              "note": 69,
+              "velocity": 74,
+              "start": 16,
+              "dur": 7
+            },
+            {
+              "channel": 10,
+              "note": 66,
+              "velocity": 70,
+              "start": 24,
+              "dur": 7
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 10,
+              "note": 86,
+              "velocity": 92,
+              "start": 0,
+              "dur": 10
+            },
+            {
+              "channel": 10,
+              "note": 74,
+              "velocity": 86,
+              "start": 10,
+              "dur": 5.5
+            },
+            {
+              "channel": 10,
+              "note": 86,
+              "velocity": 90,
+              "start": 18,
+              "dur": 10
+            },
+            {
+              "channel": 10,
+              "note": 74,
+              "velocity": 86,
+              "start": 28,
+              "dur": 3.5
+            }
+          ]
+        }
+      ],
+      "onDevice": [
+        1784571322,
+        1263607422,
+        3926624230,
+        1822536354,
+        1279739770,
+        161514930
+      ],
+      "onDeviceName": "SEQTRAK"
+    },
+    {
+      "channel": 11,
+      "channelAssigned": true,
+      "armed": false,
+      "muted": false,
+      "soloed": false,
+      "clips": [
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 11,
+              "note": 65,
+              "velocity": 92,
+              "start": 0,
+              "dur": 3.6
+            },
+            {
+              "channel": 11,
+              "note": 65,
+              "velocity": 86,
+              "start": 16,
+              "dur": 3.6
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 11,
+              "note": 62,
+              "velocity": 94,
+              "start": 0,
+              "dur": 3.6
+            },
+            {
+              "channel": 11,
+              "note": 62,
+              "velocity": 88,
+              "start": 8,
+              "dur": 3.6
+            },
+            {
+              "channel": 11,
+              "note": 62,
+              "velocity": 84,
+              "start": 20,
+              "dur": 3.6
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 11,
+              "note": 60,
+              "velocity": 96,
+              "start": 0,
+              "dur": 3.6
+            },
+            {
+              "channel": 11,
+              "note": 60,
+              "velocity": 88,
+              "start": 12,
+              "dur": 3.6
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 11,
+              "note": 63,
+              "velocity": 94,
+              "start": 0,
+              "dur": 3.6
+            },
+            {
+              "channel": 11,
+              "note": 63,
+              "velocity": 88,
+              "start": 10,
+              "dur": 3.6
+            },
+            {
+              "channel": 11,
+              "note": 63,
+              "velocity": 86,
+              "start": 22,
+              "dur": 3.6
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 11,
+              "note": 61,
+              "velocity": 96,
+              "start": 0,
+              "dur": 3.6
+            },
+            {
+              "channel": 11,
+              "note": 61,
+              "velocity": 88,
+              "start": 14,
+              "dur": 3.6
+            }
+          ]
+        },
+        {
+          "length": 32,
+          "phase": 0,
+          "notes": [
+            {
+              "channel": 11,
+              "note": 66,
+              "velocity": 104,
+              "start": 0,
+              "dur": 3.6
+            },
+            {
+              "channel": 11,
+              "note": 66,
+              "velocity": 92,
+              "start": 10,
+              "dur": 3.6
+            },
+            {
+              "channel": 11,
+              "note": 66,
+              "velocity": 96,
+              "start": 20,
+              "dur": 3.6
+            }
+          ]
+        }
+      ],
+      "onDevice": [
+        3011088376,
+        3177940858,
+        1839461814,
+        2050890235,
+        32099142,
+        3444066520
+      ],
+      "onDeviceName": "SEQTRAK"
+    }
+  ],
+  "devicePresets": [
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 1,
+      "preset": 773
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 2,
+      "preset": 782
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 3,
+      "preset": 775
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 4,
+      "preset": 457
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 5,
+      "preset": 543
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 6,
+      "preset": 1440
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 7,
+      "preset": 1746
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 8,
+      "preset": 1639
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 9,
+      "preset": 1745
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 10,
+      "preset": 2013
+    }
+  ],
+  "deviceControls": [
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 1,
+      "cc": 7,
+      "value": 104
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 2,
+      "cc": 7,
+      "value": 120
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 3,
+      "cc": 7,
+      "value": 112
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 4,
+      "cc": 7,
+      "value": 90
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 5,
+      "cc": 7,
+      "value": 95
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 6,
+      "cc": 7,
+      "value": 100
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 7,
+      "cc": 7,
+      "value": 120
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 8,
+      "cc": 7,
+      "value": 104
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 9,
+      "cc": 7,
+      "value": 108
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 10,
+      "cc": 7,
+      "value": 94
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 11,
+      "cc": 7,
+      "value": 96
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 1,
+      "cc": 91,
+      "value": 0
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 1,
+      "cc": 94,
+      "value": 0
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 6,
+      "cc": 91,
+      "value": 24
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 6,
+      "cc": 94,
+      "value": 0
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 7,
+      "cc": 91,
+      "value": 18
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 7,
+      "cc": 94,
+      "value": 0
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 8,
+      "cc": 91,
+      "value": 24
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 8,
+      "cc": 94,
+      "value": 0
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 9,
+      "cc": 91,
+      "value": 14
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 9,
+      "cc": 94,
+      "value": 0
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 10,
+      "cc": 91,
+      "value": 16
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 10,
+      "cc": 94,
+      "value": 0
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 11,
+      "cc": 91,
+      "value": 22
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 11,
+      "cc": 94,
+      "value": 0
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 1,
+      "cc": 10,
+      "value": 64
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 2,
+      "cc": 10,
+      "value": 86
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 3,
+      "cc": 10,
+      "value": 54
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 4,
+      "cc": 10,
+      "value": 98
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 5,
+      "cc": 10,
+      "value": 40
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 6,
+      "cc": 10,
+      "value": 104
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 7,
+      "cc": 10,
+      "value": 38
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 8,
+      "cc": 10,
+      "value": 26
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 9,
+      "cc": 10,
+      "value": 94
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 10,
+      "cc": 10,
+      "value": 76
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 11,
+      "cc": 10,
+      "value": 64
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 2,
+      "cc": 91,
+      "value": 16
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 3,
+      "cc": 91,
+      "value": 10
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 4,
+      "cc": 91,
+      "value": 6
+    },
+    {
+      "target": "SEQTRAK:SEQTRAK MIDI 1 28:0",
+      "channel": 5,
+      "cc": 91,
+      "value": 8
+    }
+  ],
+  "deviceNrpns": [],
+  "deviceParts": {
+    "blofeld:blofeld port:0#1": 1,
+    "blofeld:blofeld port:0#2": 2,
+    "blofeld:blofeld port:0#3": 3,
+    "blofeld:blofeld port:0#4": 4,
+    "blofeld:blofeld port:0#5": 5,
+    "blofeld:blofeld port:0#6": 6,
+    "seqtrak:seqtrak midi 1 port:0#8": 8,
+    "seqtrak:seqtrak midi 1 port:0#9": 9,
+    "seqtrak:seqtrak midi 1 port:0#10": 10,
+    "seqtrak:seqtrak midi 1 port:0#1": 1,
+    "seqtrak:seqtrak midi 1 port:0#2": 2,
+    "seqtrak:seqtrak midi 1 port:0#3": 3,
+    "seqtrak:seqtrak midi 1 port:0#4": 4,
+    "seqtrak:seqtrak midi 1 port:0#5": 5,
+    "seqtrak:seqtrak midi 1 port:0#6": 6,
+    "seqtrak:seqtrak midi 1 port:0#7": 7
+  },
+  "deviceStates": [
+    {
+      "device": "SEQTRAK",
+      "state": {
+        "version": 1,
+        "types": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 2,
+          "7": 2,
+          "8": 2,
+          "9": 2,
+          "10": 4,
+          "11": 5
+        },
+        "sounds": {
+          "1": 773,
+          "2": 782,
+          "3": 775,
+          "4": 457,
+          "5": 543,
+          "6": 1440,
+          "7": 1746,
+          "8": 1639,
+          "9": 1745,
+          "10": 2013
+        },
+        "blocks": {
+          "3040": "004368696e6120440020476f6e67203700322076330000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000407f00000000000000000000000000000500480001001001000040",
+          "3041": "0101000015000a00080013003300000000000000000000000b000400390009004000000000000000000000000000000000000000000000000000000000000000000000002e4001",
+          "3042": "022800000a0055000a00410046000000000000000000000000000000160040002e004000000000000000000000000000000000000000000000000000000000000000000060400001",
+          "3043": "011201000600040005001200320000000000000000002b00030003003a00070040000000000000000000000000000000000000000000000000000000000000000000007f00000001",
+          "3044": "0c2800000300000026004000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000007f00000001",
+          "3045": "0c7c00000000080000006400000000007f00400000007f0000004a0000004f0000000000640000000000000000000000000000000000000000000000000000000000007f00000001",
+          "3046": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007f00000001",
+          "3047": "400c070040140701401c0701402c07014034070001",
+          "3049": "0d70000000000d006d0003004b000900400036004000000000000d003900240040000a00000000000000000000000000000000000000000000000000000000000000007f",
+          "3050": "6840017f007f00000000000040000000000000000000010001000100010001000100000000000000007d",
+          "3051": "7856017f007f00000000000040000000000000000000010001000100010001000100000000000000007d",
+          "3052": "7036017f007f00000000000040000000000000000000010001000100010001000100000000000000007d",
+          "3053": "5a62017f007f00000000000040000000000000000000010001000100010001000100000000000000007d",
+          "3054": "5f28017f007f00000000000040000000000000000000010001000100010001000100000000000000007d",
+          "3055": "6468017f007f00000000000040000000000000000000010001000100010001000100000000000000007d",
+          "3056": "7826017f007f000000000000400000000000000000000100010001000100010001000000000000000000",
+          "3057": "681a017f007f00000000000040000000000000000000010001000100010001000100000000000000007d",
+          "3058": "6c5e017f007f00000000000040000000000000000000010001000100010001000100000000000000007d",
+          "3059": "5e4c017f007f000000000000400000000000000000000100010001000100010001000000000000000000",
+          "3065": "3c3f43463e4144483f43464a4144484b43464a4d44484b4f464a4d50000000003c4043473e4145484043474a4145484c43474a4d45484c4f474a4d51000000003c3f43463e4144483f43464a4144484b43464a4d44484b4f464a4d50000000003c4043473e4145484043474a4145484c43474a4d45484c4f474a4d5100000000",
+          "3066": "3c3f43463e4144483f43464a4144484b43464a4d44484b4f464a4d50000000003c4043473e4145484043474a4145484c43474a4d45484c4f474a4d51000000003c3f43463e4144483f43464a4144484b43464a4d44484b4f464a4d50000000003c4043473e4145484043474a4145484c43474a4d45484c4f474a4d5100000000",
+          "3067": "3c3f43463e4144483f43464a4144484b43464a4d44484b4f464a4d50000000003c4043473e4145484043474a4145484c43474a4d45484c4f474a4d51000000003c3f43463e4144483f43464a4144484b43464a4d44484b4f464a4d50000000003c4043473e4145484043474a4145484c43474a4d45484c4f474a4d5100000000",
+          "3068": "3c3f43463e4144483f43464a4144484b43464a4d44484b4f464a4d50000000003c4043473e4145484043474a4145484c43474a4d45484c4f474a4d51000000003c3f43463e4144483f43464a4144484b43464a4d44484b4f464a4d50000000003c4043473e4145484043474a4145484c43474a4d45484c4f474a4d5100000000",
+          "3069": "3c3f43463e4144483f43464a4144484b43464a4d44484b4f464a4d50000000003c4043473e4145484043474a4145484c43474a4d45484c4f474a4d51000000003c3f43463e4144483f43464a4144484b43464a4d44484b4f464a4d50000000003c4043473e4145484043474a4145484c43474a4d45484c4f474a4d5100000000",
+          "3075": "3c4043473e4245003e4043473c3e43453e4243473c4043453e424547000000003c3f43463c3e41453e3f43463c4145003e4143463c3f41463e414546000000003c4043003c3e41453c4143463c4041453e4143463c4043453e414546000000003c3f43463c3d41443f4346003c3f41443d3f44463c3f43443d41444600000000",
+          "3076": "3c4043473e4245003e4043473c3e43453e4243473c4043453e424547000000003c3f43463c3e41453e3f43463c4145003e4143463c3f41463e414546000000003c4043003c3e41453c4143463c4041453e4143463c4043453e414546000000003c3f43463c3d41443f4346003c3f41443d3f44463c3f43443d41444600000000",
+          "3077": "3c4043473e4245003e4043473c3e43453e4243473c4043453e424547000000003c3f43463c3e41453e3f43463c4145003e4143463c3f41463e414546000000003c4043003c3e41453c4143463c4041453e4143463c4043453e414546000000003c3f43463c3d41443f4346003c3f41443d3f44463c3f43443d41444600000000",
+          "3078": "3c4043473e4245003e4043473c3e43453e4243473c4043453e424547000000003c3f43463c3e41453e3f43463c4145003e4143463c3f41463e414546000000003c4043003c3e41453c4143463c4041453e4143463c4043453e414546000000003c3f43463c3d41443f4346003c3f41443d3f44463c3f43443d41444600000000",
+          "3079": "3c4043473e4245003e4043473c3e43453e4243473c4043453e424547000000003c3f43463c3e41453e3f43463c4145003e4143463c3f41463e414546000000003c4043003c3e41453c4143463c4041453e4143463c4043453e414546000000003c3f43463c3d41443f4346003c3f41443d3f44463c3f43443d41444600000000",
+          "3110": "40404040404000000000000000000000423e40405c4000080000007f4000004001000101000000000103000140404040404040404000404000006f4000010d4000011d40000300664001040110400140",
+          "3111": "40404040404000000000000000000000423e40406e4000080010007f4000004001000101000000000103000140404040404040404000404000006f4000010d4000011d40000300664001040110400140",
+          "3112": "40404040404000000000000000000000423e404054400008000a007f4000004001000101000000000103000140404040404040404000404000006f4000010d4000011d40000300664001040110400140",
+          "3113": "40404040404000000000000000000000423e4040564000080006007f4000004001000101000000000103000140404040404040404000404000006f4000010d4000011d40000300664001040110400140",
+          "3114": "40404040404000000000000000000000423e4040484000080008007f4000004001000101000000000103000140404040404040404000404000006f4000010d4000011d40000300664001040110400140",
+          "3115": "40404040404000000000000000020000423e40405f4000080018007f4000000001000101000000000103000140404040404040404000404000006f4000010d4000011d40000300664001040110400140",
+          "3116": "40404040404000000000000000020000423e4040474000080012007f4000000001000101000000000103000140404040404040404000404000006f4000010d4000011d40000300664001040110400140",
+          "3117": "40404040404000000000000000020000423e40404a4000080018007f4000000001000101000000000103000140404040404040404000404000006f4000010d4000011d40000300664001040110400140",
+          "3118": "40404040404000000000000000020000423e404065400008000e007f4000000001000101000000000103000140404040404040404000404000006f4000010d4000011d40000300664001040110400140",
+          "3119": "40404040404000000000000000020000423e4040394000080010007f4000000001000101000000000103000140404040404040404000404000006f4000010d4000011d40000300664001040110400140",
+          "3120": "07100000500000003c003400000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000007f",
+          "3121": "07100000500000003c003400000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000007f",
+          "3122": "0810000007000c006d0004005f0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007f",
+          "3123": "07100000500000003c003400000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000007f",
+          "3124": "07100000500000003c003400000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000007f",
+          "3125": "0d10000023000c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007f",
+          "3126": "0300000005000000310044006c001c0040002e0041000d00210048001100000001000000000000000000000000000000000000000000000000000000000000000000007f",
+          "3127": "0130000013000a0010000700360000000000000000001800350003003600060040000000000000000000000000000000000000000000000000000000000000000000007f",
+          "3128": "0112000005000a0010000400310000000000000000001400250003003800060041000000000000000000000000000000000000000000000000000000000000000000007f",
+          "3129": "0300000005000000260049006300160040002e0040006300220040000600000000000000000000000000000000000000000000000000000000000000000000000000007f",
+          "3130": "0d2f000200001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "3131": "0d2f000200001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "3132": "0d2f000200001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "3133": "0d2f000200001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "3134": "0d2f000200001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "3135": "0d2f000200001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "3136": "0d2f000200001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "3137": "0d2f000200001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "3138": "0d2f000200001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "3139": "0d2f000200001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "3140": "00002d0b0000007f4000004200004100004400000603402638152f502b251a62502c4051381800",
+          "3141": "00002d0b0000007f4000004200004100004400000603402638152f502b251a62502c4051381800",
+          "3142": "00002d0b0000007f4000004200004100004400000603402638152f502b251a62502c4051381800",
+          "3143": "00002d0b0000007f4000004200004100004400000603402638152f502b251a62502c4051381800",
+          "3144": "00002d0b0000007f4002004200004100004400000603402638152f502b251a62502c4051381800",
+          "3145": "00001c0b0000007f0000004000004100004400000603402638152f502b251a62502c4051381800",
+          "3146": "0000320b002c2c7f4002004100004000004400000603402638152f502b251a62502c4051381800",
+          "3147": "0000190b0000007f4002004000004100004400000603402638152f502b251a62502c4051381800",
+          "3148": "0000320b002c2c7f4002004100004000004400000603402638152f502b251a62502c4051381800",
+          "3149": "0000200b0000007f4002000200000400000400000603402638152f502b251a62502c4051381800",
+          "3155": "000000000000010103007f017f00010003000064006401000000000040000000",
+          "3156": "000000000000010103007f017f00010003000064006401000000000040000000",
+          "3157": "000000000000010103007f017f00010003000064006401000000000040000000",
+          "3158": "000000000000010103007f017f00010003000064006401000000000040000000",
+          "3159": "000000000000010103007f017f00010003000064006401000000000040000000",
+          "4100": "010000062c0000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f54000200003c4a7f50007f7f00000440403c24303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4101": "0100000c180000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f5400020000374a7f4a007f7f00000440403c24303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4102": "010000062e0000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f5400020000284a7f4a007f7f00000440403c24303c48010001000100010040404050400000603c400028404040010001000100010001005404404002403c",
+          "4103": "01000006020000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f51000200002d547f56007f7f00000440403c24303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4104": "01000007400000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f540002000030587f5c007f7f00000440403c24303c48010001000100010040404049430000603c400028404040010001000100010001005404404002403c",
+          "4105": "01000002270000000101004000404005337f017f00000000010000000000000000000000000000000000070b00007f4a0002002840407f35007f7f7f0004404018244c5b6b010001000100003540404040400000603c400028404040010001000100010001005404404002403c",
+          "4106": "01000002110000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f4f0002000068433258007f000000044b473c243c485c010001000075006f40404040400000603c400028404040010001000100010001005404404002403c",
+          "4107": "01000003580000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f520003005c4040322f007f717200006d401824425a69010001000100005a40404040400000603c400028404040010001000100010001005404404002403c",
+          "4108": "01000002100000000101004000404000007f297f00000000010000000000000000000000000000000000070b00007f4f000300000d543243007f7f00000440623c24303c48010001000100010031404040400000603c400028404040010001000100010001005404404002403c",
+          "4110": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4111": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4112": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4113": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4114": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4115": "010000023900000001010040004040050032017f00000000010000000000000000000000000000000000070b00007f4a0002003c40407f35007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4116": "01000002100000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f4f0002000031433260007f000000044b493c243c485c010001000075006f40404040400000603c400028404040010001000100010001005404404002403c",
+          "4117": "010000035a00000001010040004040000062787f00000000010000000000000000000000000000000000070b00007f400003003f20443232007f3066000440401824304b5a01000100007e004d40404040400000603c400028404040010001000100010001005404404002403c",
+          "4118": "01000002100000000101004000404000007f012800000000010000000000000000000000000000000000070b0000684c000300000038323d007f7f00000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4120": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4121": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4122": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4123": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4124": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4125": "000000023d0000000101004000404006007f017f00000000010000000000000000000000000000000000070b00006f4a0002002840407f4b007f7f7f0004404018244c5b6b010001000100003540404040400000603c400028404040010001000100010001005404404002403c",
+          "4126": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4127": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4128": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4130": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4131": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4132": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4133": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4134": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4135": "00000002260000000101004000404007007f017f00000000010000000000000000000000000000000000070b00007f4a0002002840407f35007f7f7f0004404018244c5b6b010001000100003540404040400000603c400028404040010001000100010001005404404002403c",
+          "4136": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4137": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4138": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4140": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4141": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4142": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4143": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4144": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4145": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4146": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4147": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4148": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4150": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4151": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4152": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4153": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4154": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4155": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4156": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4157": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4158": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4160": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4161": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4162": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4163": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4164": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4165": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4166": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4167": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4168": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4170": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4171": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4172": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4173": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4174": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f40000200007f647f50007f7f00000440403c24303c48010001000100010040404040400000403c400028404040010001000100010001005404404002403c",
+          "4175": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4176": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4177": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4178": "00000000010000000101004000404000007f017f00000000010000000000000000000000000000000000070b00007f400003000040407f32007f7f7f000440401824303c48010001000100010040404040400000603c400028404040010001000100010001005404404002403c",
+          "4200": "0401564f0004400000000100016600004040500100017f017f017f01004004404002403c24303c48010001000100010040400200006f40013d40010100260000000000007f7f7f",
+          "4201": "04017f400010400000000100016600004040500100017f017f017f01004004404002403c24303c48010001000100010040400000012e40016740010100260000000000007f7f7f",
+          "4202": "040152680000400000000100016600004040500100017f017f017f01004004404002403c24303c48010001000100010040400000003640016740010100260000000000007f7f7f",
+          "4203": "040164430018400000000100017f00004040500100017f017f017f01004004404002403c24303c48010001000100010040400000005340016740010100260000000000007f7f7f",
+          "4204": "04017f4a000c400000000100017f00004040500100017f017f017f01004004404002403c24303c48010001000100010040400000005340017152010100260000000000007f7f7f",
+          "4205": "040120540000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100280000000000007f7f7f",
+          "4206": "0300645e001040000000010001730000454856017f017f013b0100010068044b5e02473c24404c5b01000100007a006c40400000005645016751010100230000000000007f7f7f",
+          "4207": "0401305b000a400000000100017400234040500136017f0159015d01006804404002401824303c4801000100010001004a400000003640016747010106210f1c100600007f7f7f",
+          "4208": "04011258000e430000000100016e00000040380100017f015a010401006804404001401824303c4801000100010001004a400000006d48016749010100210000000000007f7f7f",
+          "4210": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4211": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4212": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4213": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4214": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4215": "040120540000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100280000000000007f7f7f",
+          "4216": "0300645e00234000000001000173000048484b017f017f013b0100010068044b5e02493c24404c5b01000100007a006c40400000012d48016751010100230000000000007f7f7f",
+          "4217": "07003a400010400015000100017400544040500100017f017f017f01006804404002401824303c4601000100010001004a620000006e28016749010100363e00000000007f7f7f",
+          "4218": "04007d400010400000000100016e00001040500100017f0132010601006804404002401824303c4801000100010001004a400000004a5901674f010100210000000000007f7f7f",
+          "4220": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4221": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4222": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4223": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4224": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4225": "040120540000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100280000000000007f7f7f",
+          "4226": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4227": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4228": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4230": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4231": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4232": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4233": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4234": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4235": "040120540000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100280000000000007f7f7f",
+          "4236": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4237": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4238": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4240": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4241": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4242": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4243": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4244": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4245": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4246": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4247": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4248": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4250": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4251": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4252": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4253": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4254": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4255": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4256": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4257": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4258": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4260": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4261": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4262": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4263": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4264": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4265": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4266": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4267": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4268": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4270": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4271": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4272": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4273": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4274": "04017f400004400000000100016600004040500100017f017f017f01006804404002403c24303c48010001000100010040400200003640016740010100260000000000007f7f7f",
+          "4275": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4276": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4277": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4278": "040120400000400000000100016600004040500100017f017f017f01006804404002401824303c4801000100010001004a400000003640016740010100260000000000007f7f7f",
+          "4809": "070042000050000000004040404040404040000000000000",
+          "4909": "01007f7f2a2a7f7f000000000005000100001271000000010100010045000000",
+          "4919": "01007f7f2a2a7f7f00000000000a000100001c56000000010100033245000000",
+          "4929": "01007f7f2a2a7f7f00000000000500010000127100000001010001003b000000",
+          "4939": "01007f7f2a2a7f7f00000000000a000100001c5600000001010003323b000000",
+          "304a": "0d2f000200001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "304b": "036440000001027f00000000003040010000304001400000",
+          "304c": "036440000000007f00000000000000000000000000000000",
+          "304d": "3c3e3f414344460000000000000000003c3e40414345470000000000000000003c3f414346484b0000000000000000003c3e404345484a0000000000000000003c3e40424345470000000000000000003c3e3f414345460000000000000000003c3e40414345460000000000000000003c3d3f41434446000000000000000000",
+          "305a": "6040017f007f000000000000400000000000000000000100010001000100010001000000000000000000",
+          "311a": "40404040404000000000000000020000423e40407f4000080016007f4000004001000101000000000103000140404040404040404000404000006f4000010d4000011d40000300664001040110400140",
+          "312a": "0d2800076800000000027b003400000000000000000001004f0000000000000000000000000000000000000000000000000000000000000000000000000000000000007f",
+          "313a": "0d2f000200001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "314a": "0000200b0000007f40020040000041000042000006004040404040404040404040404040404000"
+        }
+      }
+    }
+  ],
+  "samplerPads": [
+    {
+      "device": "SEQTRAK",
+      "pads": [
+        {
+          "pad": 1,
+          "name": "Erhu A",
+          "audio": "41f18d7829b60c2adfbf",
+          "length": 132352,
+          "values": {
+            "level": 112,
+            "pan": 0,
+            "pitch": 0,
+            "fine": 0,
+            "attack": 0,
+            "release": 50,
+            "choke": 1,
+            "eqLow": 0,
+            "eqHigh": 0,
+            "start": 0,
+            "end": 132335,
+            "loopLength": 132351,
+            "loop": false,
+            "oneShot": true,
+            "muted": false
+          }
+        },
+        {
+          "pad": 2,
+          "name": "Erhu B",
+          "audio": "87f737dea42ea2683752",
+          "length": 132352,
+          "values": {
+            "level": 108,
+            "pan": 0,
+            "pitch": 0,
+            "fine": 0,
+            "attack": 0,
+            "release": 50,
+            "choke": 1,
+            "eqLow": 0,
+            "eqHigh": 0,
+            "start": 0,
+            "end": 132335,
+            "loopLength": 132351,
+            "loop": false,
+            "oneShot": true,
+            "muted": false
+          }
+        },
+        {
+          "pad": 3,
+          "name": "Guzheng",
+          "audio": "72fad6fae491d0f1a58b",
+          "length": 132352,
+          "values": {
+            "level": 105,
+            "pan": 0,
+            "pitch": 0,
+            "fine": 0,
+            "attack": 0,
+            "release": 50,
+            "choke": 2,
+            "eqLow": 0,
+            "eqHigh": 0,
+            "start": 0,
+            "end": 132335,
+            "loopLength": 132351,
+            "loop": false,
+            "oneShot": true,
+            "muted": false
+          }
+        },
+        {
+          "pad": 4,
+          "name": "Dizi A",
+          "audio": "7e8e2b8b7ed62aa281a8",
+          "length": 132352,
+          "values": {
+            "level": 110,
+            "pan": 0,
+            "pitch": 0,
+            "fine": 0,
+            "attack": 0,
+            "release": 50,
+            "choke": 3,
+            "eqLow": 0,
+            "eqHigh": 0,
+            "start": 0,
+            "end": 132335,
+            "loopLength": 132351,
+            "loop": false,
+            "oneShot": true,
+            "muted": false
+          }
+        },
+        {
+          "pad": 5,
+          "name": "Dizi B",
+          "audio": "ce34ec09bc54e170edef",
+          "length": 132352,
+          "values": {
+            "level": 105,
+            "pan": 0,
+            "pitch": 0,
+            "fine": 0,
+            "attack": 0,
+            "release": 50,
+            "choke": 3,
+            "eqLow": 0,
+            "eqHigh": 0,
+            "start": 0,
+            "end": 132335,
+            "loopLength": 132351,
+            "loop": false,
+            "oneShot": true,
+            "muted": false
+          }
+        },
+        {
+          "pad": 6,
+          "name": "Sheng",
+          "audio": "0d803dbc55a95136549a",
+          "length": 132352,
+          "values": {
+            "level": 100,
+            "pan": 0,
+            "pitch": 0,
+            "fine": 0,
+            "attack": 0,
+            "release": 50,
+            "choke": 4,
+            "eqLow": 0,
+            "eqHigh": 0,
+            "start": 0,
+            "end": 132335,
+            "loopLength": 132351,
+            "loop": false,
+            "oneShot": true,
+            "muted": false
+          }
+        },
+        {
+          "pad": 7,
+          "name": "Suona",
+          "audio": "a44e6d616af3418ef648",
+          "length": 132352,
+          "values": {
+            "level": 115,
+            "pan": 0,
+            "pitch": 0,
+            "fine": 0,
+            "attack": 0,
+            "release": 50,
+            "choke": 5,
+            "eqLow": 0,
+            "eqHigh": 0,
+            "start": 0,
+            "end": 132351,
+            "loopLength": 132351,
+            "loop": false,
+            "oneShot": true,
+            "muted": false
+          }
+        }
+      ]
+    }
+  ]
+}
