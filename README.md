@@ -28,6 +28,9 @@ For the Pi's own Wi-Fi (network and password `midirouter`) write `sudo AP=1 bash
 module that AI programs use. To update, save the open session and run `sudo bash ~/myprojects/midirouter/bootstrap.sh`.
 The full documentation is installed with the program, in `~/myprojects/midirouter`.
 
+This repository holds the installer and the demo. The program itself is one archive, `raspidaw.tar.gz`, in
+[Releases](https://github.com/ivaneser/raspidaw/releases/latest): the installer downloads and unpacks it, there is nothing to copy by hand.
+
 ## Demo: "China D Gong 72 v3"
 The session from the video, in [demo/](demo):
 - [China-D-Gong-72-SEQTRAK.zip](demo/China-D-Gong-72-SEQTRAK.zip): the project for a Yamaha SEQTRAK, seven samples and
