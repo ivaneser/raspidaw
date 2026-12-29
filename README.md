@@ -3,6 +3,8 @@
 A music studio on a Raspberry Pi: connect synthesizers over USB and record clips, songs and scenes from a web page.
 Everything works by hand, and an AI can control all of it too, over MCP. In the video the program is called Midi Router.
 
+**[Watch the demo video](https://github.com/ivaneser/raspidaw/releases/download/demo-video/raspidaw-demo-1080p.mp4)** (12:58, 60 MB)
+
 - MIDI routing between all connected instruments
 - Clips, piano roll, on-screen keyboard with scales, track songs with pauses, scenes
 - Sounds and controls of the instruments on the page: Yamaha SEQTRAK, Arturia MicroFreak, Waldorf Blofeld, PreenFM2,
