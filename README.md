@@ -41,6 +41,15 @@ The session from the video, in [demo/](demo):
 Samples: "China traditional music instrument dataset" by Zhen Li, Hao Zhou, Shusong Xing, Binhui Wang,
 [doi.org/10.5281/zenodo.8012071](https://doi.org/10.5281/zenodo.8012071), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), selected and renamed.
 
+## Demo: "Cosmic Negotiations"
+A Yamaha SEQTRAK project with voices from the Apollo missions, 56 BPM, 16 scenes, in [demo/](demo):
+- [Cosmic-Negotiations-SEQTRAK.zip](demo/Cosmic-Negotiations-SEQTRAK.zip): the project for a Yamaha SEQTRAK, all seven samples and
+  [instructions](demo/Cosmic-Negotiations-README.txt). Load the project with Yamaha's app, then add the samples.
+- [Cosmic Negotiations.json](demo/Cosmic%20Negotiations.json): the same session for this program.
+
+Samples: [Apollo 11](https://archive.org/details/Apollo11Audio) and [Apollo 13](https://archive.org/details/Apollo13Audio) recordings by NASA,
+[Al Worden](https://archive.org/details/apolloworden) of Apollo 15 from an interview; all marked Public Domain at archive.org.
+
 ## License
 [PolyForm Noncommercial 1.0.0](LICENSE.md): free to use, change and share for noncommercial purposes. Commercial use needs the
 permission of the author. The samples keep their own licence.
